@@ -357,6 +357,8 @@ JSONLD = """<script type="application/ld+json">
 "areaServed":["南港","南港北","咲洲","コスモスクエア","住之江区","大阪市"],"employee":{"@type":"Person","name":"中村 聡","jobTitle":"院長"},"hasMap":"%s","sameAs":%s%s,%s}
 </script>
 """ % (SITE, SITE, MAPS_CID_URL, json.dumps(SAME_AS), special_hours_ld(), _EXTRA_LD)
+if SITE == "https://nakamuradental.jp":
+    JSONLD += '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"中村歯科医院","alternateName":"Nakamura Dental Office","url":"https://nakamuradental.jp/"}</script>\n'
 
 
 # =========================================================
